@@ -1,0 +1,108 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #007ea7, #00a8cc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Wrapper */
+.login-wrapper {
+  width: 320px;
+  text-align: center;
+  color: white;
+}
+
+/* Avatar */
+.avatar {
+  width: 120px;
+  height: 120px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 50%;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar i {
+  font-size: 60px;
+  color: #cfefff;
+}
+
+/* Form */
+.login-form {
+  width: 100%;
+}
+
+/* Input */
+.input-box {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid rgba(255,255,255,0.7);
+  margin-bottom: 25px;
+  padding: 8px 0;
+}
+
+.input-box i {
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.input-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  width: 100%;
+  font-size: 14px;
+}
+
+.input-box input::placeholder {
+  color: rgba(255,255,255,0.8);
+}
+
+/* Options */
+.options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 30px;
+}
+
+.options label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.options a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: white;
+  color: #007ea7;
+}

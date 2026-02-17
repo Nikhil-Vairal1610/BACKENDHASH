@@ -1,0 +1,109 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #007ea7, #00a8cc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-wrapper {
+  width: 350px;
+  text-align: center;
+  color: white;
+  backdrop-filter: blur(10px);
+    padding: 40px 30px;
+  /* background: rgba(255, 255, 255, 0.05); */
+  /* border-radius: 15px; */
+  /* box-shadow: 0 10px 25px rgba(0,0,0,0.3); */
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 50%;
+  margin: 0 auto 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar i {
+  font-size: 55px;
+  color: #cfefff;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid rgba(255,255,255,0.7);
+  margin-bottom: 25px;
+  padding: 8px 0;
+  transition: 0.3s;
+}
+
+.input-box i {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.input-box input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  width: 100%;
+  font-size: 15px;
+}
+
+.input-box input::placeholder {
+  color: rgba(255,255,255,0.8);
+}
+
+.input-box input:focus {
+  border-bottom-color: #ffffff;
+}
+
+/* Button */
+.register-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+  letter-spacing: 1px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  /* border-radius: 8px; */
+}
+
+.register-btn:hover {
+  background: white;
+  color: #007ea7;
+}
+
+.switch-text {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.switch-text a {
+  color: white;
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 400px) {
+  .register-wrapper {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
